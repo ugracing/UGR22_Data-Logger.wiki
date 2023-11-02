@@ -2,8 +2,8 @@
 
 This section is responsible for dealing with interaction and usage for the USB on the STM32...
 Folders:
-- [[App|#App]]
-- [[Target|#Target]]
+- [App](https://github.com/ugracing/UGR22_Data-Logger/wiki/USB_DEVICE#app)
+- [Target](https://github.com/ugracing/UGR22_Data-Logger/wiki/USB_DEVICE#target)
 
 ## App:
 
