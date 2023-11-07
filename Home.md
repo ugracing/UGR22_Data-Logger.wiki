@@ -20,11 +20,11 @@ We also have config files such as:
 
 Beyond this we have the folders:
 - [Core](https://github.com/ugracing/UGR22_Data-Logger/wiki/Core)
-- [Debug](https://github.com/ugracing/UGR22_Data-Logger/wiki/Debug)
-- [FATFS](https://github.com/ugracing/UGR22_Data-Logger/wiki/FATFS)
+- [Debug (ARCHIVE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/Debug)
+- [FATFS (ALMOST NO USER CODE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/FATFS)
 - [USB_DEVICE](https://github.com/ugracing/UGR22_Data-Logger/wiki/USB_DEVICE)
-- [Drivers](https://github.com/ugracing/UGR22_Data-Logger/wiki/Drivers)
-- [.settings](https://github.com/ugracing/UGR22_Data-Logger/wiki/settings)
-- [Middleware](https://github.com/ugracing/UGR22_Data-Logger/wiki/Middleware)
-- [UGR-22-Schem etc.](https://github.com/ugracing/UGR22_Data-Logger/wiki/Schem)
+- [Drivers (NO USER CODE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/Drivers)
+- [.settings (NO USER CODE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/settings)
+- [Middleware (NO USER CODE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/Middleware)
+- [UGR-22-Schem etc. (NO USER CODE)](https://github.com/ugracing/UGR22_Data-Logger/wiki/Schematic-Gerbers)
 
